@@ -52,3 +52,9 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# Rider
+riderModule.iml
+/_ReSharper.Caches/
+.idea/
+/Fury.sln.DotSettings.user
