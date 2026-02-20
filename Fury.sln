@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fury", "src\Fury\Fury.csproj", "{324CDB17-2908-4CD8-89DD-B9416625F95F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{4522EDA7-7156-4617-9E15-9AA737D187CF}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+		LICENSE = LICENSE
+		README.RU.md = README.RU.md
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fury.Demo", "src\Fury.Demo\Fury.Demo.csproj", "{14FAEB0C-A91C-49E4-A0EE-1C9952C13BA7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fury.Tests", "src\Fury.Tests\Fury.Tests.csproj", "{1575ACFE-99F2-4ECF-84CD-DDC03C1575A9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{324CDB17-2908-4CD8-89DD-B9416625F95F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{324CDB17-2908-4CD8-89DD-B9416625F95F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{324CDB17-2908-4CD8-89DD-B9416625F95F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{324CDB17-2908-4CD8-89DD-B9416625F95F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{14FAEB0C-A91C-49E4-A0EE-1C9952C13BA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14FAEB0C-A91C-49E4-A0EE-1C9952C13BA7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14FAEB0C-A91C-49E4-A0EE-1C9952C13BA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14FAEB0C-A91C-49E4-A0EE-1C9952C13BA7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1575ACFE-99F2-4ECF-84CD-DDC03C1575A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1575ACFE-99F2-4ECF-84CD-DDC03C1575A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1575ACFE-99F2-4ECF-84CD-DDC03C1575A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1575ACFE-99F2-4ECF-84CD-DDC03C1575A9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
